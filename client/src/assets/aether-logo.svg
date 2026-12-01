@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#08080A"/>
+    </linearGradient>
+    <linearGradient id="rimG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.18)"/>
+      <stop offset="50%" stop-color="rgba(255,59,48,0.2)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.05)"/>
+    </linearGradient>
+  </defs>
+  <!-- Premium Dark Squircle Base -->
+  <rect width="512" height="512" rx="124" fill="url(#bgG)"/>
+  <rect x="6" y="6" width="500" height="500" rx="118" fill="none" stroke="url(#rimG)" stroke-width="2.5"/>
+  
+  <!-- Architectural Æ Monogram in Crisp Alabaster Platinum -->
+  <g fill="#F5F5F7">
+    <!-- Slanted Left Leg of 'A' -->
+    <polygon points="196,104 246,104 154,408 104,408"/>
+    <!-- Central Spine bridging A and E -->
+    <polygon points="240,104 290,104 290,408 240,408"/>
+    <!-- Triangular Counter Bridge (A Crossbar) -->
+    <polygon points="192,270 242,270 242,312 179,312"/>
+    <!-- Top Arm of 'E' with forward chamfer -->
+    <polygon points="290,104 416,104 388,148 290,148"/>
+    <!-- Middle Arm of 'E' with forward chamfer -->
+    <polygon points="290,270 388,270 360,312 290,312"/>
+    <!-- Bottom Arm of 'E' with forward chamfer -->
+    <polygon points="290,364 388,364 416,408 290,408"/>
+  </g>
+  <!-- Micro Crimson Kinetic Accent -->
+  <polygon points="240,104 246,104 246,148 240,148" fill="#FF3B30"/>
+</svg>

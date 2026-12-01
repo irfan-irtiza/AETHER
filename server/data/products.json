@@ -1,0 +1,271 @@
+[
+  {
+    "id": "t-shirt-tape-details",
+    "name": "T-SHIRT WITH TAPE DETAILS",
+    "subtitle": "Relaxed Heavyweight Graphic Tee",
+    "category": "tops",
+    "price": 120,
+    "originalPrice": 120,
+    "badge": "NEW",
+    "rating": 4.5,
+    "reviewsCount": 85,
+    "description": "This graphic t-shirt is perfect for any occasion. Crafted from a soft and breathable fabric, it offers superior comfort and effortless style.",
+    "specs": ["100% Premium Combed Cotton", "Tape side-seam detailing", "Reinforced crew neck collar", "Pre-shrunk finish"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": true,
+    "colorways": [
+      {
+        "id": "black",
+        "name": "Black",
+        "hex": "#111111",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1000&q=80" },
+          { "label": "Detail", "url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      },
+      {
+        "id": "white",
+        "name": "White",
+        "hex": "#FFFFFF",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skinny-fit-jeans",
+    "name": "SKINNY FIT JEANS",
+    "subtitle": "Comfort Stretch Denim in Deep Indigo",
+    "category": "bottoms",
+    "price": 240,
+    "originalPrice": 260,
+    "badge": "-20%",
+    "rating": 4.5,
+    "reviewsCount": 124,
+    "description": "Expertly cut from 12.5oz Japanese stretch denim. Features a tapered silhouette from knee to ankle with subtle hand-whiskering.",
+    "specs": ["98% Cotton, 2% Elastane", "Custom gunmetal branded hardware", "YKK heavy zip fly", "Hand-finished edge distressing"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": true,
+    "colorways": [
+      {
+        "id": "indigo",
+        "name": "Deep Indigo",
+        "hex": "#1E3A8A",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "checkered-shirt",
+    "name": "CHECKERED SHIRT",
+    "subtitle": "Brushed Flannel Overshirt",
+    "category": "shirts",
+    "price": 180,
+    "originalPrice": 180,
+    "badge": "BESTSELLER",
+    "rating": 4.5,
+    "reviewsCount": 73,
+    "description": "Classic buffalo check rendered in soft double-faced brushed cotton flannel. Ideal for versatile seasonal layering.",
+    "specs": ["100% Brushed Cotton Flannel", "Dual chest patch pockets", "Mother-of-pearl buttons", "Boxy relaxed overshirt fit"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": true,
+    "colorways": [
+      {
+        "id": "red-black",
+        "name": "Crimson Plaid",
+        "hex": "#991B1B",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sleeve-striped-t-shirt",
+    "name": "SLEEVE STRIPED T-SHIRT",
+    "subtitle": "Athletic Heritage Raglan Tee",
+    "category": "tops",
+    "price": 130,
+    "originalPrice": 160,
+    "badge": "-30%",
+    "rating": 4.5,
+    "reviewsCount": 68,
+    "description": "Clean retro-athletic aesthetic featuring contrasting shoulder racing stripes and high-density chest embroidery.",
+    "specs": ["Heavyweight 240gsm jersey cotton", "Contrast knit shoulder bands", "Ribbed collar binding", "Tailored modern fit"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": true,
+    "colorways": [
+      {
+        "id": "charcoal",
+        "name": "Charcoal Black",
+        "hex": "#27272A",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vertical-striped-shirt",
+    "name": "VERTICAL STRIPED SHIRT",
+    "subtitle": "Camp Collar Oxford Casual Shirt",
+    "category": "shirts",
+    "price": 212,
+    "originalPrice": 232,
+    "badge": "-20%",
+    "rating": 5.0,
+    "reviewsCount": 94,
+    "description": "Crafted from airy Italian linen-cotton blend. The relaxed resort camp collar and vertical candy stripe elevate any summer wardrobe.",
+    "specs": ["55% Linen, 45% Organic Cotton", "Convertible camp collar", "Straight split hem", "Breathable open weave"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": false,
+    "colorways": [
+      {
+        "id": "sage-green",
+        "name": "Sage Stripe",
+        "hex": "#059669",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "courage-graphic-t-shirt",
+    "name": "COURAGE GRAPHIC T-SHIRT",
+    "subtitle": "Vintage Washed Boxy Tee",
+    "category": "tops",
+    "price": 145,
+    "originalPrice": 145,
+    "badge": "HOT",
+    "rating": 4.0,
+    "reviewsCount": 51,
+    "description": "Vintage garment-dyed treatment gives this graphic t-shirt an authentic worn-in drape from day one.",
+    "specs": ["100% ringspun carded cotton", "Screenprinted botanical typography", "Blind-stitched sleeves and hem"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": false,
+    "colorways": [
+      {
+        "id": "olive",
+        "name": "Washed Olive",
+        "hex": "#4D533C",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loose-fit-bermuda-shorts",
+    "name": "LOOSE FIT BERMUDA SHORTS",
+    "subtitle": "Pleated Cotton Twill Walking Short",
+    "category": "bottoms",
+    "price": 80,
+    "originalPrice": 80,
+    "badge": "ESSENTIAL",
+    "rating": 4.0,
+    "reviewsCount": 39,
+    "description": "Tailored with front double pleats and an elasticated rear waistband for unrestricted casual movement.",
+    "specs": ["100% durable cotton twill", "Elasticized comfort back waist", "Deep welted slant pockets", "9-inch inseam"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": false,
+    "colorways": [
+      {
+        "id": "sand-khaki",
+        "name": "Sand Khaki",
+        "hex": "#D4B996",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "faded-skinny-jeans",
+    "name": "FADED SKINNY JEANS",
+    "subtitle": "Vintage Stone-Washed Denim",
+    "category": "bottoms",
+    "price": 210,
+    "originalPrice": 210,
+    "badge": "TOP RATED",
+    "rating": 4.5,
+    "reviewsCount": 88,
+    "description": "Stone-washed in natural enzymes to achieve a distinct 90s vintage rock-and-roll fade.",
+    "specs": ["12oz Ring-Spun Denim", "Reinforced pocket bags", "Antiqued brass rivets"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": false,
+    "colorways": [
+      {
+        "id": "stone-black",
+        "name": "Stone Black",
+        "hex": "#3F3F46",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kinetic-titanium-sneaker",
+    "name": "AETHER COURT SNEAKER 01",
+    "subtitle": "Clean Italian Calfskin Court Shoe",
+    "category": "sneakers",
+    "price": 280,
+    "originalPrice": 350,
+    "badge": "-20%",
+    "rating": 4.9,
+    "reviewsCount": 112,
+    "description": "Handcrafted in Civitanova Marche with full-grain Italian nappa leather, cushioned latex footbed, and stitched Margom rubber outsole.",
+    "specs": ["Full-grain Italian nappa leather", "Margom rubber cupsole", "Calfskin lining throughout", "Waxed cotton laces"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": true,
+    "colorways": [
+      {
+        "id": "triple-white",
+        "name": "Pristine White",
+        "hex": "#FFFFFF",
+        "angles": [
+          { "label": "Profile", "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "modular-storm-hoodie",
+    "name": "MODULAR 3L STORM HOODIE",
+    "subtitle": "Heavy 500GSM Loopback Terry Pullover",
+    "category": "outerwear",
+    "price": 190,
+    "originalPrice": 190,
+    "badge": "WINTER READY",
+    "rating": 4.8,
+    "reviewsCount": 77,
+    "description": "Cut from custom 500GSM ultra-dense organic cotton terry. Features an architectural cross-over hood and hidden kangaroo zip pocket.",
+    "specs": ["500GSM French Terry Cotton", "Reinforced double-layered hood", "Pre-washed for zero shrinkage"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "inStock": true,
+    "isFeatured": true,
+    "colorways": [
+      {
+        "id": "pitch-black",
+        "name": "Pitch Black",
+        "hex": "#09090B",
+        "angles": [
+          { "label": "Front", "url": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=80" }
+        ]
+      }
+    ]
+  }
+]

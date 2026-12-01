@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g fill="#0A0A0C">
+    <!-- Slanted Left Leg of 'A' -->
+    <polygon points="196,104 246,104 154,408 104,408"/>
+    <!-- Central Spine bridging A and E -->
+    <polygon points="240,104 290,104 290,408 240,408"/>
+    <!-- Triangular Counter Bridge (A Crossbar) -->
+    <polygon points="192,270 242,270 242,312 179,312"/>
+    <!-- Top Arm of 'E' with forward chamfer -->
+    <polygon points="290,104 416,104 388,148 290,148"/>
+    <!-- Middle Arm of 'E' with forward chamfer -->
+    <polygon points="290,270 388,270 360,312 290,312"/>
+    <!-- Bottom Arm of 'E' with forward chamfer -->
+    <polygon points="290,364 388,364 416,408 290,408"/>
+  </g>
+  <!-- Subtle Crimson Kinetic Energy Notch -->
+  <polygon points="240,104 246,104 246,148 240,148" fill="#FF3B30"/>
+</svg>

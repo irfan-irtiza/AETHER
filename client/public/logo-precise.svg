@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="108" fill="#0A0A0C"/>
+  <rect x="8" y="8" width="496" height="496" rx="100" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>
+
+  <g fill="#F5F5F7">
+    <!-- Left diagonal leg of 'A' -->
+    <polygon points="106,406 218,106 266,106 154,406"/>
+
+    <!-- Central vertical column uniting A and E -->
+    <rect x="236" y="106" width="46" height="300"/>
+
+    <!-- 'E' Top Bar -->
+    <polygon points="236,106 396,106 374,152 236,152"/>
+
+    <!-- Connecting Crossbar ('A' horizontal extending into 'E' middle arm) -->
+    <polygon points="152,246 364,246 346,290 170,290"/>
+
+    <!-- 'E' Bottom Bar -->
+    <polygon points="236,360 374,360 396,406 236,406"/>
+  </g>
+  
+  <!-- Subtle Crimson/Amber Architectural Brand Mark Point -->
+  <circle cx="410" cy="106" r="6" fill="#FF3B30"/>
+</svg>

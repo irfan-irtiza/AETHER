@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#0A0A0C">
+    <!-- Left diagonal arm of 'A' -->
+    <polygon points="120,400 236,112 282,112 166,400"/>
+    
+    <!-- Center vertical spine bridging A and E -->
+    <rect x="246" y="112" width="42" height="288"/>
+    
+    <!-- Top arm of 'E' with clean terminal -->
+    <polygon points="280,112 396,112 376,154 280,154"/>
+    
+    <!-- Central connecting crossbar of 'A' & 'E' -->
+    <polygon points="172,268 356,268 336,310 190,310"/>
+    
+    <!-- Bottom arm of 'E' with matching terminal -->
+    <polygon points="280,358 376,358 396,400 280,400"/>
+  </g>
+</svg>
